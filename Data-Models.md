@@ -44,3 +44,11 @@ The training data we have extracted and are using for our `IR` and `ML` system i
   "name": "Event name"
 }
 ````
+
+As we can see, we have events with unique `id`'s paired with venues with unique `id`'s.  Various other info exists within the event itself, including a description, category, and title. 
+
+## Vectorizing Events 
+As we can see, the above 
+
+
+
