@@ -41,6 +41,6 @@ The training data we have extracted and are using for our `IR` and `ML` system i
   "time_from_now": -1491102246,
   "type": "public",
   "id": "123456789",
-  "name": "Event Name"
+  "name": "Event name"
 }
 ````
