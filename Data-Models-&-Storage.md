@@ -1,4 +1,4 @@
-This document details the data models utilized for various purposes.
+This document details the data models and storage mentalities utilized within the app. 
 
 ## Training Data 
 
