@@ -48,7 +48,15 @@ The training data we have extracted and are using for our `IR` and `ML` system i
 As we can see, we have events with unique `id`'s paired with venues with unique `id`'s.  Various other info exists within the event itself, including a description, category, and title. 
 
 ## Vectorizing Events 
-As we can see, the above 
+
+We aim to unpack all text from the events we're dealing with and utilize that text to vectorize the events themselves.  This will allow us to perform `TFIDF` on event documents initially to initially generate results for venues before user feedback has been gathered.  The text fields we utilize include the `name`, `description`, and `category` of the event.  
+
+## Storage Logistics
+
+
+## Recommendations Data Model
+
+
 
 
 
