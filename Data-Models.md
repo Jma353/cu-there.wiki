@@ -6,7 +6,7 @@ The training data we have extracted and are using for our `IR` and `ML` system i
 
 ````
 {
-  "category": "HEALTH_WELLNESS",
+  "category": "EVENT_CATEGORY",
   "distance": 5499.306269657295,
   "stats": {
     "attending": 13,
