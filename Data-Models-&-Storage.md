@@ -78,4 +78,31 @@ We plan on logging clicks / users' viewport scrolling to aid in matching user-ge
 
 ## Recommendations Data Model
 
-Once expressing one's event description, a user can expect to receive recommendations regarding `terms` they should use in their official event description, overall `times` that are optimal to hold an event of said type, and `venues` where they might want to have the event.  These `venues` will have their own list of `times`, too, so the user has more insight as to when events at that particular venue tend to thrive.  
+Once expressing one's event description, a user can expect to receive recommendations regarding `terms` they should use in their official event description, overall `times` that are optimal to hold an event of said type, and `venues` where they might want to have the event.  These `venues` will have their own list of `times`, too, so the user has more insight as to when events at that particular venue tend to thrive.  The following articulates the overall, resultant recommendations data model: 
+
+````
+{
+  "tags": [
+    "free",
+    "tech",
+    "learning",
+    "memes",
+    "gates",
+    "internship",
+    "jobs",
+    "microsoft",
+    "coding",
+    "challenge"
+  ],
+  "times": [
+    "6:30PM",
+    "7:00PM",
+    "8:00PM",
+    "8:15PM",
+    "9:30PM"
+  ], 
+  "venues": [
+    // Venue format from training data, with additional "times" array
+  ]
+}
+````
