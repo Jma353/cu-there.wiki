@@ -1,5 +1,3 @@
-# CU There: Information Retrieval & Machine Learning System
-
 This document outlines the machine learning system for CU There.
 
 The goal of the system is to provide recommendations of times and locations for an event on the Cornell campus given a textual description of the event.
